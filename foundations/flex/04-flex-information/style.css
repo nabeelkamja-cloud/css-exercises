@@ -24,3 +24,10 @@ img {
   justify-content: center;
   background: #eee;
 }
+.title{
+  display: flex;
+  justify-content: center;
+}
+.header{
+  display:flex;
+}

@@ -49,6 +49,7 @@ ul {
 /* new code */
 .header{
   display: flex;
+  align-items:center;
   justify-content:space-between;
   padding:8px;
 }
@@ -60,9 +61,10 @@ ul{
 .left{
   display: flex;
   gap:16px;
+  align-items:center;
 }
 .right{
   display: flex;
   gap:16px;
-  align-items: center;
+  align-items:center;
 }

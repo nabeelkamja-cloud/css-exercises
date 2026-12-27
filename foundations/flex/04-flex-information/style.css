@@ -25,9 +25,14 @@ img {
   background: #eee;
 }
 .title{
-  display: flex;
+  display:flex;
   justify-content: center;
+  gap:32px;
+
 }
 .header{
   display:flex;
+  justify-content: center;
+  width:200px;
+  gap:52px;
 }

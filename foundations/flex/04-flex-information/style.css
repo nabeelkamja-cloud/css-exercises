@@ -27,12 +27,14 @@ img {
 .title{
   display:flex;
   justify-content: center;
-  gap:32px;
 
 }
 .header{
   display:flex;
   justify-content: center;
-  width:200px;
   gap:52px;
 }
+.text{
+  width:200px;
+}
+.gap{gap:32px;}

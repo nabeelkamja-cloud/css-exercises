@@ -67,3 +67,7 @@ button.cancel {
   border: 1px solid #ddd;
   color: royalblue;
 }
+.modal{
+  display:flex;
+  gap:15px;
+}

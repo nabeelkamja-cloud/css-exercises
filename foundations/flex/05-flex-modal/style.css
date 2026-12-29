@@ -84,3 +84,7 @@ button.cancel {
   font-weight: bold;
   font-size: 20px;
 }
+.close {
+  display:flex;
+  justify-content: space-between;
+}

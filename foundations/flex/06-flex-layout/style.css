@@ -5,6 +5,8 @@ body {
   margin: 0;
   overflow: hidden;
   font-family: Roboto, sans-serif;
+  display:flex;
+  flex-direction: column;
 }
 
 img {
@@ -42,6 +44,8 @@ input {
   flex-direction: column;
   align-items: center;
   gap:8px;
+  flex-grow: 1;
+  justify-content: center;
 }
 .buttons{
   padding:8px;
@@ -52,8 +56,6 @@ input {
   padding:8px;
   background-color: #eeeeee;
 }
-/* .footer{
-  flex-direction: column;
-  height: 300px;
-  justify-content: flex-end;
-} */
+ul {
+    list-style-type: none;
+}

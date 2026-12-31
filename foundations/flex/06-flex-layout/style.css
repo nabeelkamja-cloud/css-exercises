@@ -47,7 +47,7 @@ input {
   flex-grow: 1;
   justify-content: center;
 }
-.buttons{
+button {
   padding:8px;
 }
 .footer{
@@ -63,5 +63,5 @@ ul {
     list-style-type: none;
 }
 a {
-  text-decoration-color: gray;
+  color: gray;
 }

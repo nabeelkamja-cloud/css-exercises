@@ -63,7 +63,7 @@ a {
   text-decoration: none;
 }
 .box {
-  display:flex
+  display:flex;
   flex-grow: 1;
 }
 .cards{

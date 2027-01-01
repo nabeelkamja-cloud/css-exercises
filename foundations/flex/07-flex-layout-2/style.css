@@ -27,6 +27,7 @@ body {
   border: 1px solid #eee;
   box-shadow: 2px 4px 16px rgba(0,0,0,.06);
   border-radius: 4px;
+  width: 300px;
 }
 
 
@@ -53,7 +54,7 @@ body {
 .card{
   display:flex;
   flex-grow: 1; 
-  padding:48px;
+  /* padding:48px; */
 }
 ul {
     /* list-style-type: none; */
@@ -70,5 +71,6 @@ a {
 .cards{
   display:flex;
   flex-wrap: wrap;
-  width: 300px;
+  padding:48px;
+  gap: 8px;
 }

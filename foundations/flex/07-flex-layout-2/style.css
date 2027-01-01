@@ -70,4 +70,5 @@ a {
 .cards{
   display:flex;
   flex-wrap: wrap;
+  width: 300px;
 }
